@@ -1,0 +1,8 @@
+{
+  "appId": "com.mergifystudios.rucklog",
+  "appName": "RuckLog",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}
