@@ -1,16 +1,12 @@
-# RuckLog: GPS Ruck Log — App Store Connect listing pack (PREPARED, not submitted)
+# RuckLog: GPS Ruck Log — App Store Connect listing pack (paid-upfront copy, 2026-12-26)
 
 Copy mirrors the live Google Play listing for the same app (source:
-`/home/hatch/workspace/google-play-apps/rucklog/release/listing/listing-text.md`,
-pricing-model lines updated for the v1.1.0 flip, 2026-12-04), with store
-wording adapted for the App Store. The shipped core is Android
-**v1.1.0 (vc2)** — the flip build: filed on Play 2026-12-02 as v1.0.0
-paid-upfront, then the flip was EXECUTED in Play Console on 2026-12-04
-(RuckLog ~11:36–11:52 ET: `pro_unlock` created + verified ACTIVE at
-$0.99, price flipped Paid → FREE permanently, v1.1.0 update sent for
-review — memory 2026-12-04 / PAID-FLIP-LEDGER completion section).
-apps-source.json's RuckLog record still describes the 2026-12-02
-v1.0.0 paid-upfront live check and is stale on pricing.
+`/home/hatch/workspace/google-play-apps/rucklog/release/listing/listing-text.md`),
+with store wording adapted for the App Store. Pricing verified
+2026-12-26 from the shipped UNLOCKED core: $0.99 PAID-UPFRONT —
+every feature included (GPS recording, full history, all three
+challenges, CSV export, backup & restore, unlimited crews).
+NO in-app purchases.
 
 ## Identity
 - **Name:** `RuckLog: GPS Ruck Log` (21)
@@ -18,20 +14,16 @@ v1.0.0 paid-upfront live check and is stale on pricing.
 - **Bundle ID:** com.mergifystudios.rucklog
 - **SKU:** rucklog-ios
 - **Categories:** Health & Fitness / Sports
-- **Price:** Free app + one $0.99 non-consumable IAP `rucklog_pro_unlock`
-  (StoreKit product submitted with the version; paywall screenshot in
-  the review pack). No subscriptions. (Android product ID is
-  `pro_unlock`; Apple requires account-unique IDs, hence the prefix —
-  same per-app pattern as the other fleet ports.)
+- **Price:** $0.99 paid download. No IAP, no subscriptions, no ads.
 - **Age rating:** expected 4+ (questionnaire at submission; no objectionable content).
 
 ## Promotional text (170 chars)
-GPS ruck log with honest calorie math. Recording, history and all three challenges are free — Pro ($0.99 once) adds CSV export, backup & restore and unlimited crews.
+GPS ruck log with honest calorie math. Recording, history, all three challenges, CSV export, backup and unlimited crews — pay once, everything included.
 
 ## Description
 RuckLog is a GPS ruck log for people who walk under load — firefighters, soldiers, GORUCK athletes and anyone training with a weighted pack. Tap start, walk, tap finish: distance, elevation gain, pace and an honest calorie estimate, kept in a logbook that lives on your phone and nowhere else.
 
-No account. No subscription. No social feed. No ads. Free to download — recording, history and every challenge are in; Pro ($0.99 once) adds CSV export, backup & restore, and unlimited crews.
+No account. No subscription. No social feed. No ads. Pay once — recording, history, every challenge, CSV export, backup & restore, and unlimited crews are all included.
 
 HONEST CALORIE MATH
 Most fitness apps hide their calorie math. RuckLog shows its work. Estimates use the Pandolf load-carriage equation — the published U.S. Army Research Institute formula for the energy cost of walking with a load — applied segment by segment to your actual speed and the actual grade you climbed, using your body weight and your pack weight. The full formula, its terrain factors and a worked example are inside the app, and every ruck in your history shows the exact inputs behind its number. An estimate, stated like one.
@@ -47,9 +39,16 @@ THREE CHALLENGES BUILT IN
 EVERYTHING ELSE YOU'D EXPECT
 • Full history, kept forever, no cap
 • Pack weight, terrain selection (road, dirt, trail, brush, sand — each with its real Pandolf terrain factor)
-• CSV export and a backup file you own (Pro)
+• CSV export and a backup file you own — included
+• Unlimited crews — included
 • Dark and light themes
 • Works fully offline
+
+ONE PRICE, EVERYTHING INCLUDED
+RuckLog is a paid app, bought once at download for $0.99. Every
+feature is unlocked from the first open. There are no in-app purchases,
+no subscription, and no features held back behind a second paywall.
+What you buy is the whole app.
 
 RuckLog is a training log, not a medical device. Calorie figures are estimates from a published formula, not measurements. Train smart, hydrate, and build load gradually.
 
@@ -71,11 +70,8 @@ NOT "Data Not Collected" — this app uses location. Declare:
   off the device (no server exists), never shared, never used for
   tracking. Purpose: App Functionality. Linked to identity: No.
   Tracking: No.
-- **Purchase history:** purchases are processed by the App Store; the
-  app receives only the entitlement signal (Pro owned / not owned).
-  Declare per ASC guidance for StoreKit IAP at submission.
 - All other data types: none. No account, no ads, no analytics, no
-  third-party SDKs that collect data.
+  in-app purchases, no third-party SDKs that collect data.
 - Location permission strings shipped in the binary:
   NSLocationWhenInUseUsageDescription +
   NSLocationAlwaysAndWhenInUseUsageDescription (finishing a ruck
@@ -84,13 +80,12 @@ NOT "Data Not Collected" — this app uses location. Declare:
 
 ## App Review Information
 - **Sign-in required:** No.
-- **Notes:** Recording is user-started: open the Ruck tab, enter pack +
-  body weight, tap Start ruck (grant location when asked), walk at
-  least ~0.05 mi, tap Finish — the ruck lands in History. The Pro
-  unlock is the $0.99 non-consumable `rucklog_pro_unlock`; the paywall
-  is on the Pro screen (More → See Pro). Grandfathering: installs whose
-  firstInstallTime predates the 2026-12-05 flip cutoff keep Pro — the
-  iOS bridge supplies this install's first-launch time natively, so a
-  fresh iOS install correctly receives no grant. See
+- **Notes:** Paid-upfront build — no paywall, no IAP, nothing held back;
+  every feature is unlocked. Recording is user-started: open the Ruck
+  tab, enter pack + body weight, tap Start ruck (grant location when
+  asked), walk at least ~0.05 mi, tap Finish — the ruck lands in
+  History. Grandfathering surface is preserved in the core
+  (firstInstallTime / gfPro), and entitlement is pinned included in
+  this iOS build, so a fresh iOS install has everything on. See
   BUILD-RECORD-IOS.md for the bridge surface and the iOS cuts applied
   to the core.
